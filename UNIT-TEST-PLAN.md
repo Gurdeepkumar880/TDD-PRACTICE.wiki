@@ -7,22 +7,27 @@
 ``Describe total``
 #  it should return 10 when array is{5,3,2}
 ##  it should return 0 when array is empty
+### it should return 2.0 when array is(1.5,0.5,2.5)
 
 ``Describe average``
 #  it should return 0 when array is empty
 ##  it should return 7 when array is{5,7,9}
+### it should return 60 when array is{60.1,60.3,60.4}
 
 ``Describe smallest``
 #  it should return 2 when array is{3,2,6}
 ##  it should return 0 when array is null
+### it should return 10 when array is{10,100,1000}
 
 ``Describe largest``
 #  it should return 10 when array is{6,8,10}
-##  it should return 0 when array is null
+##  it should return 0 when array is null.
+### it should return 1000 when array is{10,100,1000}
 
 ``Describe merge``
 #  it should return null when the both array is empty
-##  it should return{4,-8,10,0} when array is{4,10}and 2array {-8,0}###  it should return {4,8} when array is{4,8}and 2array {4,8}
+##  it should return{4,-8,10,0} when array is{4,10}and 2array {-8,0}
+###  it should return {4,8} when array is{4,8}and 2array {4,8}
 
 ``Describe latest``
 #  it should return 8 when array is{9,3,8}
